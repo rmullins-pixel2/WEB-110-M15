@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PaletteFlow Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<link rel="script.js" rel="script">
+
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div>
+
+            <div class="logo">
+                Palette<span>Flow</span>
+            </div>
+
+            <p>
+                Generate accessible
+                color systems instantly.
+            </p>
+
+        </div>
+
+        <div class="controls">
+
+            <button
+                id="generateBtn"
+                class="primary">
+
+                Generate Palette
+
+            </button>
+
+            <button
+                id="exportBtn"
+                class="secondary">
+
+                Export CSS
+
+            </button>
+
+            <button
+                id="saveBtn"
+                class="secondary">
+
+                Save Palette
+
+            </button>
+
+            <button
+                id="themeBtn"
+                class="secondary">
+
+                🌙 Theme
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div
+        class="palette"
+        id="palette">
+
+    </div>
+
+    <div class="contrast-section">
+
+        <h2>
+            WCAG Contrast Checker
+        </h2>
+
+        <div
+            class="contrast-controls">
+
+            <select id="foreground"></select>
+
+            <span>VS</span>
+
+            <select id="background"></select>
+
+            <button
+                class="primary"
+                id="checkContrast">
+
+                Check Contrast
+
+            </button>
+
+        </div>
+
+        <div
+            id="contrastResults"
+            class="contrast-results">
+
+            Select two colors.
+
+        </div>
+
+    </div>
+
+    <div class="favorites">
+
+        <h2>
+            Saved Palettes
+        </h2>
+
+        <br>
+
+        <div
+            class="favorite-list"
+            id="favorites">
+
+        </div>
+
+    </div>
+
+</div>
+
+<div
+    id="toast"
+    class="toast">
+
+</div>
+
+<script>
